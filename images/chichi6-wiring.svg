@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="1100" height="580" font-family="Menlo, Consolas, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#f4f6f2"/>
+<text x="30" y="38" font-size="22" font-weight="700" fill="#16211d">Iskra 6 배선도 (3열 × 2행, col2row)</text>
+<text x="30" y="60" fill="#5d6b65">위에서 본 투시도입니다. 파란 점 = 스위치 핀 A(열), 주황 점 = 스위치 핀 B(다이오드로 연결)</text>
+<polyline points="175,190 175,95 800,95" fill="none" stroke="#1f6fb5" stroke-width="3"/>
+<line x1="175" y1="190" x2="175" y2="340" stroke="#1f6fb5" stroke-width="3"/>
+<polyline points="345,190 345,120 800,120" fill="none" stroke="#1f6fb5" stroke-width="3"/>
+<line x1="345" y1="190" x2="345" y2="340" stroke="#1f6fb5" stroke-width="3"/>
+<polyline points="515,190 515,145 800,145" fill="none" stroke="#1f6fb5" stroke-width="3"/>
+<line x1="515" y1="190" x2="515" y2="340" stroke="#1f6fb5" stroke-width="3"/>
+<path d="M 225 281 H 335 A 10 10 0 0 1 355 281 H 505 A 10 10 0 0 1 525 281 H 800" fill="none" stroke="#b4501f" stroke-width="3"/>
+<text x="345" y="265" text-anchor="middle" font-size="11" fill="#16211d">절연</text>
+<text x="515" y="265" text-anchor="middle" font-size="11" fill="#16211d">절연</text>
+<path d="M 225 431 H 800" fill="none" stroke="#b4501f" stroke-width="3"/>
+<rect x="160" y="175" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="200" y="213" text-anchor="middle" font-weight="700" fill="#16211d">K0</text>
+<text x="200" y="229" text-anchor="middle" font-size="11" fill="#5d6b65">r0 c0</text>
+<circle cx="175" cy="190" r="6" fill="#1f6fb5"/>
+<circle cx="225" cy="240" r="6" fill="#b4501f"/>
+<line x1="225" y1="240" x2="225" y2="259" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="217,259 233,259 225,273" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="216" y1="273" x2="234" y2="273" stroke="#16211d" stroke-width="3"/>
+<line x1="225" y1="273" x2="225" y2="281" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="225" cy="281" r="4" fill="#16211d"/>
+<rect x="330" y="175" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="370" y="213" text-anchor="middle" font-weight="700" fill="#16211d">K1</text>
+<text x="370" y="229" text-anchor="middle" font-size="11" fill="#5d6b65">r0 c1</text>
+<circle cx="345" cy="190" r="6" fill="#1f6fb5"/>
+<circle cx="395" cy="240" r="6" fill="#b4501f"/>
+<line x1="395" y1="240" x2="395" y2="259" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="387,259 403,259 395,273" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="386" y1="273" x2="404" y2="273" stroke="#16211d" stroke-width="3"/>
+<line x1="395" y1="273" x2="395" y2="281" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="395" cy="281" r="4" fill="#16211d"/>
+<rect x="500" y="175" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="540" y="213" text-anchor="middle" font-weight="700" fill="#16211d">K2</text>
+<text x="540" y="229" text-anchor="middle" font-size="11" fill="#5d6b65">r0 c2</text>
+<circle cx="515" cy="190" r="6" fill="#1f6fb5"/>
+<circle cx="565" cy="240" r="6" fill="#b4501f"/>
+<line x1="565" y1="240" x2="565" y2="259" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="557,259 573,259 565,273" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="556" y1="273" x2="574" y2="273" stroke="#16211d" stroke-width="3"/>
+<line x1="565" y1="273" x2="565" y2="281" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="565" cy="281" r="4" fill="#16211d"/>
+<rect x="160" y="325" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="200" y="363" text-anchor="middle" font-weight="700" fill="#16211d">K3</text>
+<text x="200" y="379" text-anchor="middle" font-size="11" fill="#5d6b65">r1 c0</text>
+<circle cx="175" cy="340" r="6" fill="#1f6fb5"/>
+<circle cx="225" cy="390" r="6" fill="#b4501f"/>
+<line x1="225" y1="390" x2="225" y2="409" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="217,409 233,409 225,423" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="216" y1="423" x2="234" y2="423" stroke="#16211d" stroke-width="3"/>
+<line x1="225" y1="423" x2="225" y2="431" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="225" cy="431" r="4" fill="#16211d"/>
+<rect x="330" y="325" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="370" y="363" text-anchor="middle" font-weight="700" fill="#16211d">K4</text>
+<text x="370" y="379" text-anchor="middle" font-size="11" fill="#5d6b65">r1 c1</text>
+<circle cx="345" cy="340" r="6" fill="#1f6fb5"/>
+<circle cx="395" cy="390" r="6" fill="#b4501f"/>
+<line x1="395" y1="390" x2="395" y2="409" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="387,409 403,409 395,423" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="386" y1="423" x2="404" y2="423" stroke="#16211d" stroke-width="3"/>
+<line x1="395" y1="423" x2="395" y2="431" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="395" cy="431" r="4" fill="#16211d"/>
+<rect x="500" y="325" width="80" height="80" rx="8" fill="#e8ebe7" stroke="#8a968f" stroke-width="2"/>
+<text x="540" y="363" text-anchor="middle" font-weight="700" fill="#16211d">K5</text>
+<text x="540" y="379" text-anchor="middle" font-size="11" fill="#5d6b65">r1 c2</text>
+<circle cx="515" cy="340" r="6" fill="#1f6fb5"/>
+<circle cx="565" cy="390" r="6" fill="#b4501f"/>
+<line x1="565" y1="390" x2="565" y2="409" stroke="#16211d" stroke-width="2.5"/>
+<polygon points="557,409 573,409 565,423" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<line x1="556" y1="423" x2="574" y2="423" stroke="#16211d" stroke-width="3"/>
+<line x1="565" y1="423" x2="565" y2="431" stroke="#16211d" stroke-width="2.5"/>
+<circle cx="565" cy="431" r="4" fill="#16211d"/>
+<text x="581" y="271" font-size="11" fill="#16211d">1N4148</text>
+<text x="581" y="285" font-size="11" fill="#16211d">줄무늬 ↓ 행 쪽</text>
+<rect x="800" y="70" width="280" height="391" rx="10" fill="#fff" stroke="#16211d" stroke-width="2"/>
+<text x="820" y="155" font-weight="700" fill="#16211d">Pro Micro nRF52840</text>
+<text x="820" y="171" font-size="11" fill="#5d6b65">(nice!nano v2 호환)</text>
+<circle cx="800" cy="95" r="5" fill="#1f6fb5"/>
+<text x="818" y="99" fill="#16211d"><tspan font-weight="700">COL0</tspan>  P1.04  <tspan fill="#5d6b65">(핀 7)</tspan></text>
+<circle cx="800" cy="120" r="5" fill="#1f6fb5"/>
+<text x="818" y="124" fill="#16211d"><tspan font-weight="700">COL1</tspan>  P0.10  <tspan fill="#5d6b65">(핀 10)</tspan></text>
+<circle cx="800" cy="145" r="5" fill="#1f6fb5"/>
+<text x="818" y="149" fill="#16211d"><tspan font-weight="700">COL2</tspan>  P0.09  <tspan fill="#5d6b65">(핀 9)</tspan></text>
+<circle cx="800" cy="281" r="5" fill="#b4501f"/>
+<text x="818" y="285" fill="#16211d"><tspan font-weight="700">ROW0</tspan>  P1.00  <tspan fill="#5d6b65">(핀 5)</tspan></text>
+<circle cx="800" cy="431" r="5" fill="#b4501f"/>
+<text x="818" y="435" fill="#16211d"><tspan font-weight="700">ROW1</tspan>  P1.06  <tspan fill="#5d6b65">(핀 8)</tspan></text>
+<line x1="30" y1="530" x2="70" y2="530" stroke="#1f6fb5" stroke-width="3"/><text x="78" y="534" fill="#16211d">열(COL) 와이어</text>
+<line x1="250" y1="530" x2="290" y2="530" stroke="#b4501f" stroke-width="3"/><text x="298" y="534" fill="#16211d">행(ROW) 와이어</text>
+<text x="470" y="534" fill="#16211d">다이오드: 스위치 쪽 = 애노드, 줄무늬(캐소드) = 행 쪽</text>
+<text x="30" y="556" fill="#5d6b65">"절연" 표시: ROW0 와이어가 COL1, COL2 와이어와 교차합니다. 한쪽을 피복선으로 쓰거나 테이프로 분리하세요.</text>
+</svg>
